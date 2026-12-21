@@ -24,6 +24,7 @@ h2{font-size:clamp(32px,5vw,58px);margin-bottom:16px;max-width:15em}
 .ph{background:var(--im) var(--pos,center)/cover no-repeat;background-color:var(--bg2)}
 /* header */
 header{position:fixed;top:0;left:0;right:0;z-index:30;padding-top:env(safe-area-inset-top,0px);background:var(--nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{max-width:none;padding:0 clamp(20px,4.5vw,72px)}
 nav{display:flex;align-items:center;height:66px;gap:14px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;font:800 20px/1 'Bricolage Grotesque';color:var(--ink)}
 .ring{width:46px;height:46px;border-radius:50%;background:#fff var(--ring) center/118% no-repeat;flex:none;animation:spin 14s linear infinite}
@@ -48,20 +49,38 @@ nav{display:flex;align-items:center;height:66px;gap:14px}
 .wipe.in>.ph{opacity:1;transform:scale(1)}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 /* hero */
-.hero{min-height:100svh;display:flex;align-items:flex-end;position:relative;color:#fff;padding:120px 0 64px}
-.hero .bg{position:absolute;inset:0}.hero .bg .ph{position:absolute;inset:0;animation:kb 24s ease-in-out infinite alternate;clip-path:none;opacity:0;transition:opacity 1.1s}.hero .bg .ph.a{opacity:1}.hp{position:absolute;z-index:5;right:20px;bottom:26px;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:8px;max-width:calc(100% - 40px)}.hp .c{flex-basis:100%;text-align:right;font-weight:700;font-size:14px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}.hp button{min-width:40px;height:40px;border:2px solid #fff;background:rgba(15,37,99,.45);color:#fff;font:700 15px Figtree;cursor:pointer;backdrop-filter:blur(4px);transition:.2s}.hp button:hover{background:var(--mag);border-color:var(--mag)}.hero .hp .d[aria-current=true]{background:rgba(255,200,0,.85);border-color:#ffe48a;color:#0f2563}@media(max-width:700px){.hp{left:20px;right:auto;justify-content:flex-start;bottom:18px}.hp .c{text-align:left}.hero{padding-bottom:104px}}
-.hero::before{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(90deg,rgba(10,16,40,.8),rgba(10,16,40,.2) 75%),linear-gradient(180deg,rgba(10,16,40,.15),rgba(10,16,40,.85))}
-.hero .w{width:100%}
-.hero .w{position:relative;z-index:4}
-.hero h1{color:#fff;font-size:clamp(42px,8.4vw,108px);max-width:9.5em;margin-bottom:22px}
-.hero p{font-size:clamp(17px,2vw,22px);max-width:32em}
-.stamp{display:inline-block;margin:22px 0 30px;padding:8px 16px;background:var(--yel);color:#0f2563;font-weight:800;transform:rotate(-1.5deg);box-shadow:4px 4px 0 var(--mag)}
-.cta{display:flex;flex-wrap:wrap;gap:16px}.hero .btn{position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(255,255,255,.34),rgba(255,255,255,.08));color:#fff!important;border:1px solid rgba(255,255,255,.5);border-radius:16px;backdrop-filter:blur(16px) saturate(170%);-webkit-backdrop-filter:blur(16px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -1px 0 rgba(255,255,255,.12),0 10px 30px rgba(8,14,40,.35);text-shadow:0 1px 3px rgba(0,0,0,.35);transition:transform .25s,background .25s,box-shadow .25s}
+.hero{min-height:100svh;display:flex;align-items:center;position:relative;color:#fff;padding:108px 0 116px}
+.hero .bg{position:absolute;inset:0}.hero .bg .ph{position:absolute;inset:0;animation:kb 24s ease-in-out infinite alternate;clip-path:none;opacity:0;transition:opacity 1.1s}.hero .bg .ph.a{opacity:1}
+.hero::before{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(90deg,rgba(8,14,38,.58) 0%,rgba(8,14,38,.22) 56%,rgba(8,14,38,.12) 100%),linear-gradient(180deg,rgba(8,14,38,.18) 0%,rgba(8,14,38,.06) 45%,rgba(8,14,38,.74) 100%)}
+.hero .w{width:100%;max-width:none;padding:0 clamp(20px,4.5vw,72px);position:relative;z-index:4}
+.hero-card{position:relative;overflow:hidden;max-width:596px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:clamp(26px,3.2vw,42px) clamp(22px,2.8vw,38px);background:linear-gradient(145deg,rgba(9,17,44,.76) 0%,rgba(14,28,72,.5) 100%);border:1px solid rgba(255,255,255,.2);border-radius:26px;backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);box-shadow:0 28px 70px rgba(5,10,28,.5),inset 0 1px 0 rgba(255,255,255,.24)}
+.hero-card::before{content:"";position:absolute;left:0;top:24px;bottom:24px;width:4px;border-radius:0 4px 4px 0;background:linear-gradient(180deg,var(--yel),var(--ora),var(--mag),var(--tea))}
+.hero h1{color:#fff;font-size:clamp(34px,4.3vw,58px);line-height:1.08;letter-spacing:-.025em;max-width:15ch;margin:0 0 16px;text-wrap:balance;text-shadow:0 2px 16px rgba(5,10,28,.35)}
+.hero p{font-size:clamp(15.5px,1.25vw,18.5px);line-height:1.6;color:rgba(255,255,255,.88);max-width:44ch;margin:0 0 28px;font-weight:400}
+.stamp{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:6px 13px;border-radius:999px;background:rgba(255,200,0,.15);border:1px solid rgba(255,200,0,.55);color:#ffe484;font:700 clamp(10.5px,2.7vw,12.5px)/1.2 Figtree,sans-serif;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap;transform:none;box-shadow:none}
+.stamp::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--yel);box-shadow:0 0 10px var(--yel);flex:none}
+.cta{display:flex;flex-wrap:wrap;gap:12px;width:100%}
+.hp{position:absolute;z-index:5;left:clamp(20px,4.5vw,72px);right:clamp(20px,4.5vw,72px);bottom:24px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:11px 16px 11px 20px;background:linear-gradient(135deg,rgba(10,18,46,.66),rgba(15,28,68,.44));border:1px solid rgba(255,255,255,.18);border-radius:18px;backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:0 14px 36px rgba(5,10,30,.38),inset 0 1px 0 rgba(255,255,255,.2)}
+.hp-info{display:flex;align-items:center;gap:12px;min-width:0}
+.hp-num{font:700 13px/1 Figtree,sans-serif;color:var(--yel);font-variant-numeric:tabular-nums;letter-spacing:.06em;flex:none}
+.hp-sep{width:1px;height:14px;background:rgba(255,255,255,.25);flex:none}
+.hp .c{font:600 14px/1.2 Figtree,sans-serif;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:none}
+.hp-bar{width:84px;height:3px;border-radius:99px;background:rgba(255,255,255,.22);overflow:hidden;flex:none;margin-left:4px}
+.hp-fill{display:block;width:100%;height:100%;border-radius:99px;background:var(--roll);transform-origin:left;animation:hpProg 5.5s linear both}
+@keyframes hpProg{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hp-nav{display:flex;align-items:center;gap:10px;flex:none}
+.hp-dots{display:flex;align-items:center;gap:6px}
+.hp-arrows{display:flex;align-items:center;gap:6px;padding-left:8px;border-left:1px solid rgba(255,255,255,.2)}
+@media(max-width:760px){.hero{align-items:flex-end;padding:102px 0 144px}.hero-card{max-width:100%;padding:24px 20px}.hp{flex-direction:column;align-items:stretch;gap:10px;padding:12px 14px;bottom:16px}.hp-info{justify-content:flex-start}.hp-bar{flex:1;max-width:120px;margin-left:auto}.hp-nav{justify-content:space-between}.hp-arrows{border-left:0;padding-left:0}}.hero .btn{position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(255,255,255,.34),rgba(255,255,255,.08));color:#fff!important;border:1px solid rgba(255,255,255,.5);border-radius:16px;backdrop-filter:blur(16px) saturate(170%);-webkit-backdrop-filter:blur(16px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -1px 0 rgba(255,255,255,.12),0 10px 30px rgba(8,14,40,.35);text-shadow:0 1px 3px rgba(0,0,0,.35);transition:transform .25s,background .25s,box-shadow .25s}
 .hero .btn::before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s}
 .hero .btn:hover{transform:translateY(-3px);background:linear-gradient(135deg,rgba(255,255,255,.5),rgba(255,255,255,.16));box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 16px 36px rgba(8,14,40,.45)}.hero .btn:hover::before{left:130%}
 .hero .btn.o{background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.03))}
 .hero .btn.wa{background:linear-gradient(135deg,rgba(31,190,120,.62),rgba(18,144,90,.28));border-color:rgba(150,255,205,.6)}
-.hero .hp button{border-radius:12px;border:1px solid rgba(255,255,255,.5);background:linear-gradient(135deg,rgba(255,255,255,.3),rgba(255,255,255,.06));backdrop-filter:blur(14px) saturate(160%);-webkit-backdrop-filter:blur(14px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 6px 18px rgba(8,14,40,.3)}
+.hero .hp .d{min-width:30px;height:30px;padding:0 8px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:rgba(255,255,255,.85);font:700 12.5px/1 Figtree,sans-serif;cursor:pointer;transition:all .25s ease}
+.hero .hp .d:hover{background:rgba(255,255,255,.22);color:#fff;border-color:rgba(255,255,255,.45)}
+.hero .hp .d[aria-current=true]{min-width:40px;background:var(--yel);border-color:var(--yel);color:#0f2563;box-shadow:0 4px 14px rgba(255,200,0,.35)}
+.hero .hp .arr{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.12);color:#fff;font:700 18px/1 Figtree,sans-serif;cursor:pointer;transition:all .2s ease}
+.hero .hp .arr:hover{background:rgba(255,255,255,.26);border-color:rgba(255,255,255,.55);transform:scale(1.05)}
 @keyframes kb{to{transform:scale(1.1) translateX(-2%)}}
 .mq{background:var(--ink);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0}
 .mq div{display:inline-block;animation:mq 38s linear infinite}.mq:hover div{animation-play-state:paused}
@@ -137,10 +156,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--tea);outline-offset
 <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false">☰</button></nav></div></header>
 <main>
 <section class="hero" id="home"><div class="bg wipe" id="heroWipe"><div class="ph a" role="img" aria-label="Chamunda Paints shop front" style="--im:var(--store)"></div><div class="ph" role="img" aria-label="Birla Opus Hall of Colours" style="--im:var(--hall)"></div><div class="ph" role="img" aria-label="Interior finishes display" style="--im:var(--int);--pos:left center"></div><div class="ph" role="img" aria-label="Exterior finishes and waterproofing display" style="--im:var(--ext)"></div><div class="ph" role="img" aria-label="Wallpaper display" style="--im:var(--wall)"></div></div>
-<div class="w"><h1>Bring Your Walls to Life with Colours.</h1>
+<div class="w"><div class="hero-card"><span class="stamp">Birla Opus Paint Gallery – Jamnagar</span>
+<h1>Bring Your Walls to Life with Colours.</h1>
 <p>Discover Premium Paints, Beautiful Finishes &amp; Creative Colour Solutions at Chamunda Paints.</p>
-<span class="stamp">Birla Opus Paint Gallery – Jamnagar</span>
-<div class="cta"><a class="btn" href="#services">Explore Our Services</a><a class="btn o" href="#contact">Contact Us</a><a class="btn wa" href="https://wa.me/919413931948?text=Hello%20Chamunda%20Paints%2C%20I%20want%20to%20know%20more%20about%20your%20paint%20gallery%20and%20services." target="_blank" rel="noopener">WhatsApp Us</a></div></div><div class="hp" id="hp" role="group" aria-label="Hero slides"></div></section>
+<div class="cta"><a class="btn" href="#services">Explore Our Services</a><a class="btn o" href="#contact">Contact Us</a><a class="btn wa" href="https://wa.me/919413931948?text=Hello%20Chamunda%20Paints%2C%20I%20want%20to%20know%20more%20about%20your%20paint%20gallery%20and%20services." target="_blank" rel="noopener">WhatsApp Us</a></div></div></div><div class="hp" id="hp" role="group" aria-label="Hero slides"></div></section>
 <div class="mq" aria-hidden="true"><div><span><i style="--c:var(--mag)"></i>Interior Paints</span><span><i style="--c:var(--tea)"></i>Exterior Paints</span><span><i style="--c:var(--yel)"></i>Wallpapers</span><span><i style="--c:var(--tea)"></i>Waterproofing Solutions</span><span><i style="--c:var(--ora)"></i>Allwood – Wood Finishes</span><span><i style="--c:var(--mag)"></i>Enamels</span><span><i style="--c:var(--tea)"></i>All Dry</span><span><i style="--c:var(--yel)"></i>Interior Finishes</span><span><i style="--c:var(--ora)"></i>Colour Craft</span><span><i style="--c:var(--mag)"></i>Paint Craft Service</span><span><i style="--c:var(--yel)"></i>Exterior Finishes</span><span><i style="--c:var(--tea)"></i>Paint Accessories</span><span><i style="--c:var(--ora)"></i>Dealer Paint Gallery</span><span><i style="--c:var(--mag)"></i>Interior Paints</span><span><i style="--c:var(--tea)"></i>Exterior Paints</span><span><i style="--c:var(--yel)"></i>Wallpapers</span><span><i style="--c:var(--tea)"></i>Waterproofing Solutions</span><span><i style="--c:var(--ora)"></i>Allwood – Wood Finishes</span><span><i style="--c:var(--mag)"></i>Enamels</span><span><i style="--c:var(--tea)"></i>All Dry</span><span><i style="--c:var(--yel)"></i>Interior Finishes</span><span><i style="--c:var(--ora)"></i>Colour Craft</span><span><i style="--c:var(--mag)"></i>Paint Craft Service</span><span><i style="--c:var(--yel)"></i>Exterior Finishes</span><span><i style="--c:var(--tea)"></i>Paint Accessories</span><span><i style="--c:var(--ora)"></i>Dealer Paint Gallery</span></div></div>
 
 <section><div class="w"><div class="split">
@@ -217,9 +236,9 @@ const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target
 $$('[data-w],.rv').forEach(e=>io.observe(e));
 setTimeout(()=>$('#heroWipe').classList.add('in'),150);
 const hs=$$('#heroWipe .ph'),hp=$('#hp'),cap=['Our shop front','Hall of Colours','Interior finishes','Exterior finishes','Wallpapers'];let hi=0,ht;
-hp.innerHTML='<span class="c"></span><button aria-label="Previous slide">‹</button>'+hs.map((_,i)=>'<button class="d" aria-label="Slide '+(i+1)+'">'+(i+1)+'</button>').join('')+'<button aria-label="Next slide">›</button>';
-function go(n){hs[hi].classList.remove('a');hi=(n+hs.length)%hs.length;hs[hi].classList.add('a');hp.querySelectorAll('.d').forEach((d,i)=>d.setAttribute('aria-current',i==hi));hp.querySelector('.c').textContent=cap[hi];clearInterval(ht);ht=setInterval(()=>go(hi+1),5500)}
-hp.onclick=e=>{const b=e.target.closest('button');if(!b)return;go(b.classList.contains('d')?+b.textContent-1:b.textContent=='‹'?hi-1:hi+1)};go(0);
+hp.innerHTML='<div class="hp-info"><span class="hp-num"></span><span class="hp-sep" aria-hidden="true"></span><span class="c"></span><div class="hp-bar" aria-hidden="true"><i class="hp-fill"></i></div></div><div class="hp-nav"><div class="hp-dots">'+hs.map((_,i)=>'<button class="d" aria-label="Slide '+(i+1)+': '+cap[i]+'">'+(i+1)+'</button>').join('')+'</div><div class="hp-arrows"><button class="arr" data-d="-1" aria-label="Previous slide">‹</button><button class="arr" data-d="1" aria-label="Next slide">›</button></div></div>';
+function go(n){hs[hi].classList.remove('a');hi=(n+hs.length)%hs.length;hs[hi].classList.add('a');hp.querySelectorAll('.d').forEach((d,i)=>d.setAttribute('aria-current',i==hi));hp.querySelector('.c').textContent=cap[hi];hp.querySelector('.hp-num').textContent=String(hi+1).padStart(2,'0')+' / '+String(hs.length).padStart(2,'0');const f=hp.querySelector('.hp-fill');if(f){f.style.animation='none';f.offsetWidth;f.style.animation=''}clearInterval(ht);ht=setInterval(()=>go(hi+1),5500)}
+hp.onclick=e=>{const b=e.target.closest('button');if(!b)return;go(b.classList.contains('d')?+b.textContent-1:hi+(+b.dataset.d))};go(0);
 /* pagination */
 const cards=$$('#grid .chip'),pg=$('#pg');let page=1;
 const per=()=>innerWidth<560?4:6;
